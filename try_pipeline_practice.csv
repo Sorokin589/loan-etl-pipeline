@@ -1,0 +1,16 @@
+loan_id,client_name,city,amount,credit_rating,issue_date
+2001,Olena Koval,Kyiv,15000,720,2026-01-15
+2002,  Ivan Melnyk ,lviv,8000,650,2026-01-20
+2003,Maria Bondar,Odesa,abc,700,2026-02-03
+2004,Petro Shevchuk, KYIV ,22000,580,2026-02-10
+2005,Anna Tkachenko,Lviv,-3000,690,2026-02-14
+2006,Oleh Kravets,Dnipro,12000,abc,2026-03-01
+2007,Iryna Boiko,odesa ,5000,610,invalid_date
+2008,Andrii Lysenko,Kyiv,30000,760,2026-03-12
+2009,Sofia Marchenko,Dnipro,,640,2026-03-18
+2010,Taras Rudenko,Lviv,18000,710,2026-04-02
+2011,Yulia Savchenko,Kyiv,9500,,2026-04-09
+2008,Andrii Lysenko,Kyiv,30000,760,2026-03-12
+2012,Dmytro Polishchuk,Odesa,0,600,2026-04-15
+2013,Kateryna Moroz,dnipro,7000,680,2026-05-05
+2014,Maksym Hrytsenko,Kyiv,14000,730,2026-05-21

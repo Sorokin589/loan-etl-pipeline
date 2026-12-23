@@ -1,0 +1,8 @@
+loan_id,client_name,city,amount,credit_rating,issue_date
+2001,Olena Koval,Kyiv,15000.0,720.0,2026-01-15
+2002,Ivan Melnyk,Lviv,8000.0,650.0,2026-01-20
+2004,Petro Shevchuk,Kyiv,22000.0,580.0,2026-02-10
+2008,Andrii Lysenko,Kyiv,30000.0,760.0,2026-03-12
+2010,Taras Rudenko,Lviv,18000.0,710.0,2026-04-02
+2013,Kateryna Moroz,Dnipro,7000.0,680.0,2026-05-05
+2014,Maksym Hrytsenko,Kyiv,14000.0,730.0,2026-05-21
